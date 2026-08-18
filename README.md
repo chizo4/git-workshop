@@ -1,3 +1,5 @@
+
+
 # `Git & GitHub Workshop` 📟
 
 > **Note**
@@ -51,7 +53,7 @@ Follow the steps below to setup `Git` and `GitHub` on your machine. Otherwise, y
 #### Step 2️⃣: Create a `GitHub` Account
 1. **Sign Up**:
    - Go to [github.com](https://github.com) and follow the link to start a free account.
-   - Follows the steps, i.e. provide basic information (name, email, etc.).
+   - Follow the steps, i.e. provide basic information (name, email, etc.).
    - NB: Students can often get a `PRO account` free of charge.
 
 #### Step 3️⃣: Connect `GitHub` to Your Machine
